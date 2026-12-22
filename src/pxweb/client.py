@@ -1,7 +1,7 @@
 """Client for one PxWeb API v1 database.
 
-Give it any PxWeb v1 base URL
-(``https://<host>/<app>/api/v1/<lang>/<database>``).
+Give it the server's API root (``https://<host>/<app>/api/v1``), a database
+and a language.
 """
 
 from __future__ import annotations
